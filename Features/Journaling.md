@@ -1,10 +1,23 @@
 # Journaling Features
 
-This document describes the journaling functionality in Faith Journal.
+[← Back to Home](../Home.md) | [Features Overview](../Home.md#features-documentation) | [Next: Prayer Features →](Prayer.md)
 
-## Overview
+This document describes the comprehensive journaling functionality in Faith Journal.
+
+---
+
+## 📝 Overview
 
 The journaling feature allows users to create, organize, and manage personal journal entries with rich media support, mood tracking, and privacy controls.
+
+**Key Capabilities:**
+- ✍️ Rich text editing
+- 📸 Photo attachments
+- 🎙️ Voice notes
+- 🎨 Drawing support (PencilKit)
+- 🔒 Privacy controls
+- 🏷️ Tag organization
+- 📊 Mood tracking
 
 ## Core Features
 
@@ -165,13 +178,10 @@ Journal entries contribute to:
 ## Related Features
 
 - [Prayer Features](Prayer.md)
-- [Mood Analytics](Mood-Analytics.md)
-- [Statistics View](../Features/Statistics.md)
 
 ## Related Documentation
 
 - [Data Models](../Data-Models.md)
 - [Architecture](../Architecture.md)
-- [UI Components](../UI-Components.md)
 
 

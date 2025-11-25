@@ -1,14 +1,21 @@
 # Data Models
 
+[← Back to Home](Home.md) | [Previous: Architecture](Architecture.md) | [Next: Services and Managers →](Services-and-Managers.md)
+
 This document describes all SwiftData models used in the Faith Journal app.
 
-## Overview
+---
+
+## 📊 Overview
 
 All data models use SwiftData's `@Model` macro, which provides:
-- Automatic persistence
-- CloudKit synchronization
-- Relationship management
-- Change tracking
+
+| Feature | Description |
+|---------|-------------|
+| **Automatic Persistence** | Data saved automatically to local storage |
+| **CloudKit Sync** | Seamless cloud synchronization |
+| **Relationship Management** | Automatic relationship handling |
+| **Change Tracking** | Built-in change detection and notifications |
 
 ## Core Models
 
@@ -383,8 +390,13 @@ let configuration = ModelConfiguration(
 
 ## Related Documentation
 
-- [Architecture](Architecture.md)
-- [CloudKit Integration](API/CloudKit-Integration.md)
-- [Services and Managers](Services-and-Managers.md)
+- [Architecture](Architecture.md) - Overall app architecture
+- [CloudKit Integration](API/CloudKit-Integration.md) - Data synchronization
+- [Services and Managers](Services-and-Managers.md) - Business logic layer
 
+**← [Back to Home](Home.md)** | **Previous: [Architecture](Architecture.md)** | **Next: [Services and Managers →](Services-and-Managers.md)**
+
+---
+
+*Last updated: November 2024*
 

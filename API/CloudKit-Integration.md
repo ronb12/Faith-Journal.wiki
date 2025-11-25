@@ -1,10 +1,22 @@
 # CloudKit Integration
 
+[← Back to Home](../Home.md) | [Previous: Bible Service API](Bible-Service.md) | [API Overview](../Home.md#api--integration)
+
 This document describes CloudKit integration in Faith Journal.
 
-## Overview
+---
+
+## ☁️ Overview
 
 Faith Journal uses CloudKit for data synchronization across devices, providing seamless cloud backup and multi-device access.
+
+**Key Features:**
+- 🔄 Automatic synchronization
+- 🔒 Private and public databases
+- 📱 Multi-device support
+- 🌐 Offline-first with sync when online
+- 🛡️ End-to-end encryption
+- ⚡ Conflict resolution
 
 ## CloudKit Setup
 

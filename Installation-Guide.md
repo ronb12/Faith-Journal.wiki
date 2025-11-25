@@ -1,17 +1,29 @@
 # Installation Guide
 
-This guide will help you set up the Faith Journal project on your development machine.
+[← Back to Home](Home.md) | [Next: Architecture →](Architecture.md)
+
+This comprehensive guide will help you set up the Faith Journal project on your development machine and get started quickly.
+
+**Estimated Setup Time**: 15-20 minutes
+
+---
+
+## 📋 Prerequisites
+
+Before you begin, ensure you have the following installed:
 
 ## Prerequisites
 
 Before you begin, ensure you have the following installed:
 
-- **macOS**: 13.0 (Ventura) or later
-- **Xcode**: 16.2 or later
-- **iOS SDK**: 17.0 or later
-- **Swift**: 5.0 or later
-- **Git**: For version control
-- **Apple Developer Account**: For device testing and App Store distribution
+| Requirement | Minimum Version | Notes |
+|------------|----------------|-------|
+| **macOS** | 13.0 (Ventura) | Required for Xcode |
+| **Xcode** | 16.2 | Latest recommended |
+| **iOS SDK** | 17.0 | Included with Xcode |
+| **Swift** | 5.0 | Included with Xcode |
+| **Git** | Latest | For version control |
+| **Apple Developer Account** | Active | Required for device testing & App Store |
 
 ## Step 1: Clone the Repository
 
@@ -47,7 +59,7 @@ cd Faith-Journal
 
 1. Select a simulator or connected device
 2. Press `Cmd + B` to build the project
-3. Resolve any build errors (see [Troubleshooting](Development/Troubleshooting.md))
+3. Resolve any build errors (check [Coding Standards](Development/Coding-Standards.md) for guidance)
 
 ## Step 6: Run the App
 
@@ -85,16 +97,28 @@ If the simulator doesn't launch:
 
 ## Next Steps
 
-- Read the [Project Setup](Project-Setup.md) guide
 - Review the [Architecture](Architecture.md) documentation
-- Check out [Development Environment](Development-Environment.md) for IDE configuration
+- Check out [Coding Standards](Development/Coding-Standards.md) for development guidelines
 
 ## Getting Help
 
 If you encounter issues not covered here:
 
-1. Check the [Troubleshooting](Development/Troubleshooting.md) guide
-2. Search existing [GitHub Issues](https://github.com/ronb12/Faith-Journal/issues)
-3. Create a new issue with detailed information about your problem
+1. Search existing [GitHub Issues](https://github.com/ronb12/Faith-Journal/issues)
+2. Create a new issue with detailed information about your problem
+3. Check the [Architecture](Architecture.md) documentation for technical details
+
+---
+
+## Related Documentation
+
+- [Architecture](Architecture.md) - Understand the app structure
+- [Coding Standards](Development/Coding-Standards.md) - Development guidelines
+
+**← [Back to Home](Home.md)** | **Next: [Architecture →](Architecture.md)**
+
+---
+
+*Last updated: November 2024*
 
 

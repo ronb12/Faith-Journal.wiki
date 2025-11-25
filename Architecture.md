@@ -1,6 +1,20 @@
 # Architecture
 
-This document provides an overview of the Faith Journal app architecture, design patterns, and code organization.
+[← Back to Home](Home.md) | [Previous: Installation Guide](Installation-Guide.md) | [Next: Data Models →](Data-Models.md)
+
+This document provides a comprehensive overview of the Faith Journal app architecture, design patterns, and code organization.
+
+---
+
+## 📐 Overview
+
+Faith Journal follows a **MVVM (Model-View-ViewModel)** architecture pattern with SwiftUI, leveraging SwiftData for data persistence and CloudKit for cloud synchronization.
+
+**Key Architecture Principles:**
+- Separation of concerns
+- Reactive data flow
+- Testable components
+- Scalable structure
 
 ## Overview
 
@@ -211,9 +225,14 @@ Errors are handled through:
 
 ## Related Documentation
 
-- [Data Models](Data-Models.md)
-- [Services and Managers](Services-and-Managers.md)
-- [UI Components](UI-Components.md)
-- [CloudKit Integration](API/CloudKit-Integration.md)
+- [Data Models](Data-Models.md) - Detailed model documentation
+- [Services and Managers](Services-and-Managers.md) - Service layer overview
+- [CloudKit Integration](API/CloudKit-Integration.md) - Cloud sync details
+- [Installation Guide](Installation-Guide.md) - Setup instructions
 
+**← [Back to Home](Home.md)** | **Previous: [Installation Guide](Installation-Guide.md)** | **Next: [Data Models →](Data-Models.md)**
+
+---
+
+*Last updated: November 2024*
 

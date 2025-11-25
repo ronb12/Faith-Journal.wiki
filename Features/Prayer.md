@@ -1,10 +1,22 @@
 # Prayer Features
 
+[← Back to Home](../Home.md) | [Previous: Journaling Features](Journaling.md) | [Features Overview](../Home.md#features-documentation)
+
 This document describes the prayer request management functionality in Faith Journal.
 
-## Overview
+---
+
+## 🙏 Overview
 
 The prayer feature allows users to create, track, and manage prayer requests with status tracking, answer recording, and organization tools.
+
+**Key Capabilities:**
+- ➕ Create prayer requests
+- 📊 Track prayer status (Active, Answered, Archived)
+- ✅ Record answers with notes
+- 🏷️ Organize with tags
+- 🔍 Search and filter
+- 📈 Track statistics and answer rates
 
 ## Core Features
 
@@ -169,13 +181,11 @@ Users can export prayer requests:
 ## Related Features
 
 - [Journaling Features](Journaling.md)
-- [Statistics View](Statistics.md)
-- [Notifications](../Services-and-Managers.md#notificationservice)
+- [Notification Service](../Services-and-Managers.md#notificationservice)
 
 ## Related Documentation
 
 - [Data Models](../Data-Models.md)
 - [Architecture](../Architecture.md)
-- [UI Components](../UI-Components.md)
 
 

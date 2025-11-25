@@ -25,37 +25,25 @@ Faith Journal is a comprehensive iOS application designed to help users deepen t
 
 ### Getting Started
 - [Installation Guide](Installation-Guide.md)
-- [Project Setup](Project-Setup.md)
-- [Development Environment](Development-Environment.md)
 
 ### Architecture & Design
 - [App Architecture](Architecture.md)
 - [Data Models](Data-Models.md)
 - [Services & Managers](Services-and-Managers.md)
-- [UI Components](UI-Components.md)
 
 ### Features Documentation
 - [Journaling Features](Features/Journaling.md)
 - [Prayer Features](Features/Prayer.md)
-- [Bible Study Features](Features/Bible-Study.md)
-- [Live Sessions](Features/Live-Sessions.md)
-- [Mood Analytics](Features/Mood-Analytics.md)
 
 ### Development
 - [Coding Standards](Development/Coding-Standards.md)
-- [Testing Guide](Development/Testing-Guide.md)
-- [Build & Deployment](Development/Build-and-Deployment.md)
-- [Troubleshooting](Development/Troubleshooting.md)
 
 ### API & Integration
 - [Bible Service API](API/Bible-Service.md)
 - [CloudKit Integration](API/CloudKit-Integration.md)
-- [External Services](API/External-Services.md)
 
 ### Contributing
 - [Contributing Guidelines](Contributing.md)
-- [Code Review Process](Contributing/Code-Review-Process.md)
-- [Issue Reporting](Contributing/Issue-Reporting.md)
 
 ## 🚀 Quick Links
 
@@ -111,7 +99,7 @@ Faith Journal/
 
 - **Found a bug?** [Open an issue](https://github.com/ronb12/Faith-Journal/issues)
 - **Want to contribute?** Read our [Contributing Guidelines](Contributing.md)
-- **Have a question?** Check the [FAQ](FAQ.md) or open a discussion
+- **Have a question?** Open a [discussion](https://github.com/ronb12/Faith-Journal/discussions) or [issue](https://github.com/ronb12/Faith-Journal/issues)
 
 ## 📚 Quick Navigation
 

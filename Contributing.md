@@ -1,6 +1,14 @@
 # Contributing to Faith Journal
 
+[← Back to Home](Home.md) | [Previous: Services and Managers](Services-and-Managers.md)
+
 Thank you for your interest in contributing to Faith Journal! This guide will help you get started.
+
+---
+
+## 🙏 Code of Conduct
+
+By participating in this project, you agree to:
 
 ## Code of Conduct
 
@@ -173,10 +181,22 @@ By contributing, you agree that your contributions will be licensed under the sa
 ## Related Documentation
 
 - [Installation Guide](Installation-Guide.md)
-- [Development Environment](Development-Environment.md)
 - [Coding Standards](Development/Coding-Standards.md)
-- [Testing Guide](Development/Testing-Guide.md)
+- [Architecture](Architecture.md)
 
 Thank you for contributing to Faith Journal! 🙏
 
+---
+
+## Related Documentation
+
+- [Installation Guide](Installation-Guide.md) - Setup your environment
+- [Coding Standards](Development/Coding-Standards.md) - Follow code guidelines
+- [Architecture](Architecture.md) - Understand the codebase
+
+**← [Back to Home](Home.md)** | **Previous: [Services and Managers](Services-and-Managers.md)**
+
+---
+
+*Last updated: November 2024*
 

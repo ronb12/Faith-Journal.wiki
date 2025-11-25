@@ -1,10 +1,21 @@
 # Bible Service API
 
+[← Back to Home](../Home.md) | [API Overview](../Home.md#api--integration) | [Next: CloudKit Integration →](CloudKit-Integration.md)
+
 This document describes the Bible Service API used in Faith Journal.
 
-## Overview
+---
+
+## 📖 Overview
 
 The Bible Service provides functionality to fetch Bible verses from external APIs with support for multiple translations.
+
+**Key Features:**
+- 🌐 Multi-translation support (WEB, NIV, KJV, ESV, NLT, and more)
+- 💾 Local caching for offline access
+- ⚡ Async/await API for modern Swift
+- 🛡️ Comprehensive error handling
+- 🔄 Automatic retry with exponential backoff
 
 ## Service Class
 

@@ -1,6 +1,14 @@
 # Coding Standards
 
+[← Back to Home](../Home.md) | [Development Guides](../Home.md#development) | [Contributing Guidelines](../Contributing.md)
+
 This document outlines the coding standards and best practices for Faith Journal development.
+
+---
+
+## 📋 Overview
+
+This guide ensures code consistency, readability, and maintainability across the Faith Journal project. All contributors should follow these standards.
 
 ## Swift Style Guide
 
@@ -287,7 +295,7 @@ func testJournalEntryCreation() {
 ## Related Documentation
 
 - [Architecture](../Architecture.md)
-- [Testing Guide](Testing-Guide.md)
+- [Contributing](../Contributing.md)
 - [Contributing](../Contributing.md)
 
 

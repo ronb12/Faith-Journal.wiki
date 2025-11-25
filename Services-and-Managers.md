@@ -1,10 +1,20 @@
 # Services and Managers
 
+[← Back to Home](Home.md) | [Previous: Data Models](Data-Models.md) | [Next: Contributing →](Contributing.md)
+
 This document describes all service classes and managers used in the Faith Journal app.
 
-## Overview
+---
+
+## 🔧 Overview
 
 Services and managers encapsulate business logic and provide reusable functionality across the app. They follow the singleton pattern for global access or are injected as dependencies.
+
+**Service Categories:**
+- 📖 **Bible Services** - Verse fetching and management
+- ☁️ **CloudKit Services** - Data synchronization
+- 🔔 **Notification Services** - Push and local notifications
+- 🎨 **Utility Services** - Theme, export, error handling
 
 ## Core Services
 
@@ -291,9 +301,14 @@ class MockBibleService: BibleServiceProtocol {
 
 ## Related Documentation
 
-- [Architecture](Architecture.md)
-- [Data Models](Data-Models.md)
-- [API Documentation](API/Bible-Service.md)
-- [Testing Guide](Development/Testing-Guide.md)
+- [Architecture](Architecture.md) - Overall app structure
+- [Data Models](Data-Models.md) - Data layer documentation
+- [API Documentation](API/Bible-Service.md) - API reference
+- [Coding Standards](Development/Coding-Standards.md) - Development guidelines
 
+**← [Back to Home](Home.md)** | **Previous: [Data Models](Data-Models.md)** | **Next: [Contributing →](Contributing.md)**
+
+---
+
+*Last updated: November 2024*
 

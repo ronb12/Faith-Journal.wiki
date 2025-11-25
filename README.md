@@ -11,39 +11,27 @@ Welcome to the Faith Journal wiki! This wiki contains comprehensive documentatio
 ## Documentation Index
 
 ### Getting Started
-- [Home](Home.md)
-- [Installation Guide](Installation-Guide.md)
-- [Project Setup](Project-Setup.md)
-- [Development Environment](Development-Environment.md)
+- [Home](Home.md) - Main wiki homepage
+- [Installation Guide](Installation-Guide.md) - Setup instructions
 
 ### Architecture & Design
-- [Architecture](Architecture.md)
-- [Data Models](Data-Models.md)
-- [Services and Managers](Services-and-Managers.md)
-- [UI Components](UI-Components.md)
+- [Architecture](Architecture.md) - App architecture overview
+- [Data Models](Data-Models.md) - SwiftData models
+- [Services and Managers](Services-and-Managers.md) - Service layer
 
 ### Features
-- [Journaling Features](Features/Journaling.md)
-- [Prayer Features](Features/Prayer.md)
-- [Bible Study Features](Features/Bible-Study.md)
-- [Live Sessions](Features/Live-Sessions.md)
-- [Mood Analytics](Features/Mood-Analytics.md)
+- [Journaling Features](Features/Journaling.md) - Journaling functionality
+- [Prayer Features](Features/Prayer.md) - Prayer management
 
 ### Development
-- [Coding Standards](Development/Coding-Standards.md)
-- [Testing Guide](Development/Testing-Guide.md)
-- [Build and Deployment](Development/Build-and-Deployment.md)
-- [Troubleshooting](Development/Troubleshooting.md)
+- [Coding Standards](Development/Coding-Standards.md) - Development guidelines
 
 ### API & Integration
-- [Bible Service API](API/Bible-Service.md)
-- [CloudKit Integration](API/CloudKit-Integration.md)
-- [External Services](API/External-Services.md)
+- [Bible Service API](API/Bible-Service.md) - Bible verse API
+- [CloudKit Integration](API/CloudKit-Integration.md) - Cloud synchronization
 
 ### Contributing
-- [Contributing Guidelines](Contributing.md)
-- [Code Review Process](Contributing/Code-Review-Process.md)
-- [Issue Reporting](Contributing/Issue-Reporting.md)
+- [Contributing Guidelines](Contributing.md) - How to contribute
 
 ## How to Use This Wiki
 
